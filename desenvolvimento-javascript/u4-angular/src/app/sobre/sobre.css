@@ -1,0 +1,39 @@
+.grade-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+.card {
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid transparent;
+    text-align: center;
+}
+
+.card h3 {
+    color: #0f172a;
+    font-size: 1.05rem;
+    margin-bottom: 8px;
+}
+
+.card p {
+    color: #334155;
+    font-size: 0.9rem;
+    line-height: 1.45;
+}
+
+.card.azul {
+    background-color: #eff6ff;
+    border-color: #bfdbfe;
+}
+
+.card.verde {
+    background-color: #dcfce7;
+    border-color: #86efac;
+}
+
+.card.ambar {
+    background-color: #fef3c7;
+    border-color: #fcd34d;
+}

@@ -1,0 +1,60 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.cabecalho {
+    background-color: #1e3a8a;
+    color: #ffffff;
+    padding: 20px 32px;
+}
+
+.cabecalho p {
+    color: #bfdbfe;
+    font-size: 0.9rem;
+    margin-top: 4px;
+}
+
+.menu {
+    display: flex;
+    gap: 12px;
+    padding: 12px 32px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.menu span {
+    padding: 6px 14px;
+    border-radius: 6px;
+    background-color: #f1f5f9;
+    color: #475569;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.menu span.ativo {
+    background-color: #dbeafe;
+    color: #1e3a8a;
+    border: 1px solid #2563eb;
+}
+
+.conteudo {
+    padding: 28px 32px;
+    background-color: #f8fafc;
+}
+
+.subtexto {
+    color: #475569;
+    margin-top: 6px;
+    margin-bottom: 20px;
+}
+
+.rodape {
+    background-color: #1e293b;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 14px;
+    font-size: 0.85rem;
+}
